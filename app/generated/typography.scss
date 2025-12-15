@@ -1,0 +1,75 @@
+.h1New {
+  font-size: 51px;
+  line-height: 1.4;
+  font-weight: 399;
+  
+  font-family: var(--font-agbalumo);
+}
+
+@media (max-width: 1440px) {
+  .h1New {
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: 400;
+    
+    
+  }
+}
+
+@media (max-width: 1024px) {
+  .h1New {
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 400;
+    
+    
+  }
+}
+
+@media (max-width: 768px) {
+  .h1New {
+    font-size: 36px;
+    line-height: 1.4;
+    font-weight: 400;
+    
+    font-family: var(--font-lato);
+  }
+}
+
+.variant-2 {
+  font-size: 53px;
+  line-height: 1.4;
+  font-weight: 400;
+  
+  font-family: var(--font-bitcount-grid-single);
+}
+
+@media (max-width: 1440px) {
+  .variant-2 {
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 400;
+    
+    
+  }
+}
+
+@media (max-width: 1024px) {
+  .variant-2 {
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 400;
+    
+    
+  }
+}
+
+@media (max-width: 768px) {
+  .variant-2 {
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 400;
+    
+    
+  }
+}
